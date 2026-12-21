@@ -61,7 +61,6 @@ const openBigPicture = (picture) => {
   renderComments();
 
   commentCountBlock.classList.remove('hidden');
-  // ← ЗДЕСЬ НЕ ДОЛЖНО БЫТЬ commentsLoader.classList.remove('hidden');
 };
 
 const closeBigPicture = () => {
